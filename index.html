@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - Resume Builder, Email Writer & Interview Helper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Elements Background -->
+    <div class="floating-elements"></div>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-decoration"></div>
+            <h1 class="title">🧠 AI Assistant</h1>
+            <p class="subtitle">Professional Resume Builder, Email Writer & Interview Helper</p>
+            <div class="header-message">
+                <p class="main-message">Try something new with AI</p>
+            </div>
+        </header>
+
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="resume">📄 Resume Builder</button>
+            <button class="tab-btn" data-tab="email">✉️ Email Writer</button>
+            <button class="tab-btn" data-tab="interview">🎯 Interview Helper</button>
+        </nav>
+
+        <main class="main-content">
+            <!-- Resume Builder Tab -->
+            <section id="resume-tab" class="tab-content active">
+                <div class="tool-section">
+                    <div class="cyber-header">
+                        <div class="cyber-grid"></div>
+                        <h2 class="cyber-title">
+                            <span class="cyber-text">NEURAL</span>
+                            <span class="cyber-separator">|</span>
+                            <span class="cyber-text">RESUME</span>
+                            <span class="cyber-separator">|</span>
+                            <span class="cyber-text">GENERATOR</span>
+                            <div class="cyber-underline"></div>
+                        </h2>
+                        <div class="cyber-stats">
+                            <div class="stat-hologram">
+                                <span class="stat-value">AI</span>
+                                <span class="stat-label">Powered</span>
+                            </div>
+                            <div class="stat-hologram">
+                                <span class="stat-value">∞</span>
+                                <span class="stat-label">Neural Net</span>
+                            </div>
+                            <div class="stat-hologram">
+                                <span class="stat-value">⚡</span>
+                                <span class="stat-label">Lightning Fast</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="neural-container">
+                        <div class="neural-circuit">
+                            <div class="circuit-node" data-node="1"></div>
+                            <div class="circuit-node" data-node="2"></div>
+                            <div class="circuit-node" data-node="3"></div>
+                            <div class="circuit-node" data-node="4"></div>
+                            <div class="circuit-line" data-line="1-2"></div>
+                            <div class="circuit-line" data-line="2-3"></div>
+                            <div class="circuit-line" data-line="3-4"></div>
+                        </div>
+
+                        <div class="form-progress neural-progress">
+                            <div class="progress-rail">
+                                <div class="progress-energy" id="resume-progress"></div>
+                                <div class="progress-particles">
+                                    <div class="particle" style="left: 20%; animation-delay: 0s;"></div>
+                                    <div class="particle" style="left: 50%; animation-delay: 1s;"></div>
+                                    <div class="particle" style="left: 80%; animation-delay: 2s;"></div>
+                                </div>
+                            </div>
+                            <div class="progress-stations">
+                                <div class="station active" data-step="1">
+                                    <div class="station-core"></div>
+                                    <span class="station-label">IDENTITY</span>
+                                </div>
+                                <div class="station" data-step="2">
+                                    <div class="station-core"></div>
+                                    <span class="station-label">EXPERIENCE</span>
+                                </div>
+                                <div class="station" data-step="3">
+                                    <div class="station-core"></div>
+                                    <span class="station-label">EDUCATION</span>
+                                </div>
+                                <div class="station" data-step="4">
+                                    <div class="station-core"></div>
+                                    <span class="station-label">SKILLS</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="input-form neural-form" id="resume-form">
+                            <div class="form-section neural-section active" data-section="1">
+                                <div class="section-frame">
+                                    <div class="frame-border"></div>
+                                    <div class="section-header neural-header">
+                                        <div class="header-matrix">
+                                            <div class="matrix-digit">1</div>
+                                            <div class="matrix-digit">0</div>
+                                            <div class="matrix-digit">1</div>
+                                        </div>
+                                        <h3 class="section-title neural-title">
+                                            <span class="title-hologram">👤</span>
+                                            BIOMETRIC INPUT
+                                        </h3>
+                                        <div class="header-scanline"></div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="full-name" class="neural-label">FULL NAME MATRIX</label>
+                                        <div class="input-matrix">
+                                            <input type="text" id="full-name" placeholder="Enter your designation..." required>
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">👤</div>
+                                            <div class="input-scanline"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-grid">
+                                        <div class="form-group neural-input">
+                                            <label for="email" class="neural-label">EMAIL QUANTUM</label>
+                                            <div class="input-matrix">
+                                                <input type="email" id="email" placeholder="your.quantum@domain.net" required>
+                                                <div class="input-energy"></div>
+                                                <div class="input-hologram">📧</div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group neural-input">
+                                            <label for="phone" class="neural-label">PHONE NEURALINK</label>
+                                            <div class="input-matrix">
+                                                <input type="tel" id="phone" placeholder="+1 (555) 123-4567" required>
+                                                <div class="input-energy"></div>
+                                                <div class="input-hologram">📞</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="address" class="neural-label">LOCATION GRID</label>
+                                        <div class="input-matrix">
+                                            <input type="text" id="address" placeholder="Sector, Quadrant, Planet">
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">📍</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section neural-section" data-section="2">
+                                <div class="section-frame">
+                                    <div class="frame-border"></div>
+                                    <div class="section-header neural-header">
+                                        <div class="header-matrix">
+                                            <div class="matrix-digit">0</div>
+                                            <div class="matrix-digit">1</div>
+                                            <div class="matrix-digit">1</div>
+                                        </div>
+                                        <h3 class="section-title neural-title">
+                                            <span class="title-hologram">💼</span>
+                                            CAREER MATRIX
+                                        </h3>
+                                        <div class="header-scanline"></div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="summary" class="neural-label">PROFESSIONAL ALGORITHM</label>
+                                        <div class="input-matrix">
+                                            <textarea id="summary" placeholder="Input your career algorithm and objectives..." rows="4"></textarea>
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">📝</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="experience" class="neural-label">EXPERIENCE NEURAL NET</label>
+                                        <div class="input-matrix">
+                                            <textarea id="experience" placeholder="Detail your neural pathways, achievements, and impact vectors..." rows="5"></textarea>
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">💼</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section neural-section" data-section="3">
+                                <div class="section-frame">
+                                    <div class="frame-border"></div>
+                                    <div class="section-header neural-header">
+                                        <div class="header-matrix">
+                                            <div class="matrix-digit">1</div>
+                                            <div class="matrix-digit">1</div>
+                                            <div class="matrix-digit">0</div>
+                                        </div>
+                                        <h3 class="section-title neural-title">
+                                            <span class="title-hologram">🎓</span>
+                                            KNOWLEDGE CORE
+                                        </h3>
+                                        <div class="header-scanline"></div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="education" class="neural-label">EDUCATION DATABASE</label>
+                                        <div class="input-matrix">
+                                            <textarea id="education" placeholder="Upload your knowledge matrices, certifications, and learning algorithms..." rows="4"></textarea>
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">🎓</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section neural-section" data-section="4">
+                                <div class="section-frame">
+                                    <div class="frame-border"></div>
+                                    <div class="section-header neural-header">
+                                        <div class="header-matrix">
+                                            <div class="matrix-digit">1</div>
+                                            <div class="matrix-digit">0</div>
+                                            <div class="matrix-digit">0</div>
+                                        </div>
+                                        <h3 class="section-title neural-title">
+                                            <span class="title-hologram">🛠️</span>
+                                            SKILL MATRIX
+                                        </h3>
+                                        <div class="header-scanline"></div>
+                                    </div>
+
+                                    <div class="form-group neural-input">
+                                        <label for="skills" class="neural-label">TECHNICAL ARSENAL</label>
+                                        <div class="input-matrix">
+                                            <textarea id="skills" placeholder="List your programming languages, frameworks, tools, and neural enhancements..." rows="3"></textarea>
+                                            <div class="input-energy"></div>
+                                            <div class="input-hologram">🛠️</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="skills-matrix" id="skills-preview">
+                                        <div class="matrix-header">
+                                            <span class="matrix-label">LIVE SKILL ANALYSIS</span>
+                                            <div class="matrix-scanner"></div>
+                                        </div>
+                                        <div class="skill-grid" id="skill-tags">
+                                            <!-- Dynamic skill nodes will appear here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="neural-controls">
+                                <button type="button" class="control-btn neural-back" id="prev-section">
+                                    <span class="btn-matrix">◄</span>
+                                    <span class="btn-text">PREVIOUS NODE</span>
+                                </button>
+                                <div class="control-center">
+                                    <button type="submit" class="generate-btn neural-launch">
+                                        <div class="launch-sequence">
+                                            <div class="sequence-dot"></div>
+                                            <div class="sequence-dot"></div>
+                                            <div class="sequence-dot"></div>
+                                        </div>
+                                        <span class="launch-icon">🚀</span>
+                                        <span class="launch-text">LAUNCH AI ENGINE</span>
+                                        <div class="launch-thrusters"></div>
+                                    </button>
+                                </div>
+                                <button type="button" class="control-btn neural-forward" id="next-section">
+                                    <span class="btn-text">NEXT NODE</span>
+                                    <span class="btn-matrix">►</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="output-container neural-output" id="resume-output">
+                        <div class="output-frame">
+                            <div class="frame-border"></div>
+                            <div class="output-header neural-header">
+                                <div class="header-matrix">
+                                    <div class="matrix-digit">0</div>
+                                    <div class="matrix-digit">1</div>
+                                    <div class="matrix-digit">1</div>
+                                </div>
+                                <h3 class="output-title neural-title">
+                                    <span class="title-hologram">📄</span>
+                                    RESUME HOLOGRAM
+                                </h3>
+                                <div class="header-scanline"></div>
+                            </div>
+                            <div class="output-actions neural-actions">
+                                <button class="action-btn neural-copy" data-target="resume-content">
+                                    <span class="action-icon">📋</span>
+                                    <span class="action-text">COPY MATRIX</span>
+                                </button>
+                                <button class="action-btn neural-download">
+                                    <span class="action-icon">📥</span>
+                                    <span class="action-text">DOWNLOAD CORE</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="output-content neural-display" id="resume-content">
+                            <div class="hologram-state">
+                                <div class="hologram-core">
+                                    <div class="core-ring"></div>
+                                    <div class="core-center">⚡</div>
+                                </div>
+                                <h4 class="hologram-title">AI RESUME MATRIX</h4>
+                                <p class="hologram-message">Initialize the neural form above and activate "LAUNCH AI ENGINE" to materialize your professional hologram here.</p>
+                                <div class="hologram-grid"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Email Writer Tab -->
+            <section id="email-tab" class="tab-content">
+                <div class="tool-section">
+                    <h2>Write Professional Emails</h2>
+                    <form class="input-form" id="email-form">
+                        <div class="form-group">
+                            <label for="email-subject">Subject</label>
+                            <input type="text" id="email-subject" placeholder="Email subject line" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="recipient-name">Recipient Name</label>
+                                <input type="text" id="recipient-name" placeholder="Jane Smith" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="recipient-title">Recipient Title</label>
+                                <input type="text" id="recipient-title" placeholder="Hiring Manager">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email-tone">Tone</label>
+                                <select id="email-tone" required>
+                                    <option value="">Select tone</option>
+                                    <option value="formal">Formal</option>
+                                    <option value="professional">Professional</option>
+                                    <option value="casual">Casual</option>
+                                    <option value="friendly">Friendly</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="email-purpose">Purpose</label>
+                                <select id="email-purpose" required>
+                                    <option value="">Select purpose</option>
+                                    <option value="job-application">Job Application</option>
+                                    <option value="follow-up">Follow-up</option>
+                                    <option value="thank-you">Thank You</option>
+                                    <option value="networking">Networking</option>
+                                    <option value="business-inquiry">Business Inquiry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email-context">Context/Additional Details</label>
+                            <textarea id="email-context" placeholder="Provide any additional context or specific points to include..." rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="generate-btn">🚀 Generate Email</button>
+                    </form>
+
+                    <div class="output-container" id="email-output">
+                        <div class="output-header">
+                            <h3>Email Draft</h3>
+                            <button class="copy-btn" data-target="email-content">📋 Copy</button>
+                        </div>
+                        <div class="output-content" id="email-content">
+                            <!-- Email draft will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interview Helper Tab -->
+            <section id="interview-tab" class="tab-content">
+                <div class="tool-section">
+                    <h2>Interview Question Generator</h2>
+                    <form class="input-form" id="interview-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="job-title">Job Title</label>
+                                <input type="text" id="job-title" placeholder="Software Engineer" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="experience-level">Experience Level</label>
+                                <select id="experience-level" required>
+                                    <option value="">Select level</option>
+                                    <option value="entry">Entry Level (0-2 years)</option>
+                                    <option value="mid">Mid Level (3-5 years)</option>
+                                    <option value="senior">Senior Level (6-10 years)</option>
+                                    <option value="lead">Lead/Principal (10+ years)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="industry">Industry (Optional)</label>
+                            <input type="text" id="industry" placeholder="Technology, Finance, Healthcare, etc.">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job-description">Job Description/Requirements (Optional)</label>
+                            <textarea id="job-description" placeholder="Paste job description or key requirements..." rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="generate-btn">🚀 Generate Questions</button>
+                    </form>
+
+                    <div class="output-container" id="interview-output">
+                        <div class="output-header">
+                            <h3>Interview Questions & Answers</h3>
+                            <button class="copy-btn" data-target="interview-content">📋 Copy All</button>
+                        </div>
+                        <div class="output-content" id="interview-content">
+                            <!-- Interview Q&A will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Generating with AI...</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">Powered by <span class="footer-highlight">AI-dileep214</span> @2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
